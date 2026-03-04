@@ -1,0 +1,4 @@
+backend_node/node_modules
+backend_node/.env
+frontEnd_react/node_modules
+frontEnd_react/.env
